@@ -1,6 +1,8 @@
 # ImageLab
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Contributors](https://img.shields.io/github/contributors/Garvit-png/imagelab.svg)](https://github.com/Garvit-png/imagelab/graphs/contributors)
 
 A web application for visual, block-based image processing. ImageLab lets users drag and connect Google Blockly blocks to build image processing pipelines without writing code. A React frontend provides the editor and preview, while a Python/FastAPI backend executes the pipelines with OpenCV.
 
