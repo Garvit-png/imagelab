@@ -81,7 +81,44 @@ imagelab/
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+We welcome contributions from the community! Whether you're fixing bugs, adding features, improving documentation, or helping with issues, your contributions are valued.
+
+### Quick Links
+
+- **[Quick Start Guide](.github/QUICK_START_CONTRIBUTING.md)** - Get started in 5 minutes
+- **[Contributing Guide](CONTRIBUTING.md)** - Full contribution guidelines
+- **[PR Workflow](.github/PR_WORKFLOW_GUIDE.md)** - Detailed pull request process
+- **[Creating Issues](.github/CREATING_ISSUES_GUIDE.md)** - How to report bugs and request features
+- **[Sample Issues](.github/SAMPLE_ISSUES.md)** - Ready-to-use issue templates
+
+### Ways to Contribute
+
+- 🐛 **Report bugs** - [Create a bug report](.github/ISSUE_TEMPLATE/bug_report.md)
+- ✨ **Request features** - [Create a feature request](.github/ISSUE_TEMPLATE/feature_request.md)
+- 💻 **Write code** - Look for [`good first issue`](https://github.com/OWNER/imagelab/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) labels
+- 📝 **Improve docs** - Fix typos, add examples, clarify instructions
+- 🧪 **Add tests** - Increase test coverage
+- 💬 **Help others** - Answer questions in issues and discussions
+
+### Development Setup
+
+**Frontend:**
+```bash
+cd imagelab-frontend
+cp .env.example .env
+npm ci
+npm run dev  # http://localhost:3100
+```
+
+**Backend:**
+```bash
+cd imagelab-backend
+cp .env.example .env
+uv sync --extra dev
+uv run uvicorn app.main:app --reload --port 4100  # http://localhost:4100
+```
+
+See the [Quick Start Guide](.github/QUICK_START_CONTRIBUTING.md) for detailed setup instructions.
 
 ## Code of Conduct
 
